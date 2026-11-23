@@ -195,7 +195,7 @@ function LoginPage() {
                   <select
                     value={countryCode}
                     onChange={(e) => setCountryCode(e.target.value)}
-                    className="appearance-none h-12 px-2 rounded-xl bg-card border border-border text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-[#7B6BA8] focus:border-[#7B6BA8] transition cursor-pointer w-[72px]"
+                    className="appearance-none h-12 px-2 rounded-xl bg-card border border-border text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition cursor-pointer w-[72px]"
                   >
                     {COUNTRY_CODES.map((c, i) => (
                       <option key={`${c.code}-${i}`} value={c.code}>{c.label}</option>
@@ -208,7 +208,7 @@ function LoginPage() {
                   placeholder="e.g. 98765 43210"
                   value={phoneNumber}
                   onChange={handlePhoneChange}
-                  className="flex-1 h-12 px-4 rounded-xl bg-card border border-border text-foreground text-sm placeholder:text-warm-grey/40 focus:outline-none focus:ring-2 focus:ring-[#7B6BA8] focus:border-[#7B6BA8] transition"
+                  className="flex-1 h-12 px-4 rounded-xl bg-card border border-border text-foreground text-sm placeholder:text-warm-grey/40 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition"
                   autoComplete="tel-local"
                   required
                 />
@@ -217,10 +217,7 @@ function LoginPage() {
             </div>
             <button
               type="submit"
-              className="w-full h-12 rounded-xl font-semibold text-sm text-white transition active:scale-[0.98]"
-              style={{ backgroundColor: '#7B6BA8' }}
-              onMouseEnter={(e) => ((e.currentTarget as HTMLButtonElement).style.backgroundColor = '#6a5b97')}
-              onMouseLeave={(e) => ((e.currentTarget as HTMLButtonElement).style.backgroundColor = '#7B6BA8')}
+              className="w-full h-12 rounded-full bg-primary text-primary-foreground font-semibold text-sm transition active:scale-[0.98]"
             >
               Continue
             </button>
@@ -238,7 +235,7 @@ function LoginPage() {
                 placeholder="Enter your Order ID"
                 value={orderId}
                 onChange={(e) => { setError(''); setOrderId(e.target.value); }}
-                className="w-full h-12 px-4 rounded-xl bg-card border border-border text-foreground text-sm placeholder:text-warm-grey/40 focus:outline-none focus:ring-2 focus:ring-[#7B6BA8] focus:border-[#7B6BA8] transition tracking-widest text-center text-lg font-semibold"
+                className="w-full h-12 px-4 rounded-xl bg-card border border-border text-foreground text-sm placeholder:text-warm-grey/40 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition tracking-widest text-center text-lg font-semibold"
                 autoFocus
                 required
               />
@@ -247,10 +244,9 @@ function LoginPage() {
             <button
               type="submit"
               disabled={isVerifying}
-              className="w-full h-12 rounded-xl font-semibold text-sm text-white transition active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed"
-              style={{ backgroundColor: '#7B6BA8' }}
+              className="w-full h-12 rounded-full bg-primary text-primary-foreground font-semibold text-sm transition active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed"
             >
-              {isVerifying ? 'Verifying…' : 'Verify & Sign in'}
+              {isVerifying ? 'Verifying…' : 'Continue'}
             </button>
             <button
               type="button"
