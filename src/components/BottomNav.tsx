@@ -25,7 +25,7 @@ export function BottomNav() {
 
           {tabs.map(({ to, label, icon: Icon, external, highlight }) => {
             const active = !external && loc.pathname === to;
-            const className = `flex flex-1 flex-col items-center gap-1 px-1.5 py-1 rounded-2xl text-[12px] font-body transition ${
+            const className = `flex flex-1 flex-col items-center gap-1 px-1 py-1 rounded-2xl text-[clamp(9px,2.5vw,11px)] font-body transition whitespace-nowrap ${
               active ? "text-primary font-bold" : "text-warm-grey/70 font-normal"
             }`;
             const iconEl = highlight ? (

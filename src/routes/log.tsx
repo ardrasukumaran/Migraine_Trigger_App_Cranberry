@@ -349,7 +349,7 @@ function LogPage() {
           <section>
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-[19px] font-sans font-semibold text-warm-grey/70">
+                <p className="text-[12px] text-warm-grey/40">
                   Food set {foodSetIdx + 1} of {FOOD_SETS.length}
                 </p>
                 <h2 className="font-sans text-[26px] leading-tight mt-1">
@@ -358,7 +358,7 @@ function LogPage() {
               </div>
               <Berry mood="clipboard" size={64} />
             </div>
-            <p className="text-sm text-warm-grey/80 mt-2">
+            <p className="text-[12px] text-warm-grey/40 mt-2">
               Tap anything you consumed in the 24 hours leading to the migraine.
             </p>
             <div className="mt-5 grid grid-cols-3 gap-2.5">
@@ -423,7 +423,7 @@ function LogPage() {
           <section>
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-[19px] font-sans font-semibold text-warm-grey/70">
+                <p className="text-[12px] text-warm-grey/40">
                   {nonFoodSetIdx + 1} of {NON_FOOD_SETS.length}
                 </p>
                 <h2 className="font-sans text-[26px] leading-tight mt-1">
@@ -432,7 +432,7 @@ function LogPage() {
               </div>
               <Berry mood="clipboard" size={64} />
             </div>
-            <p className="text-sm text-warm-grey/80 mt-2">
+            <p className="text-[12px] text-warm-grey/40 mt-2">
               Tap anything you experienced in the 24 hours leading to the migraine.
             </p>
             <div className="mt-5 grid grid-cols-3 gap-2.5 items-start">

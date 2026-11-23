@@ -173,9 +173,6 @@ function LoginPage() {
         <div className="flex flex-col items-center gap-3 mb-8">
           <Berry mood="wave" size={80} />
           <div className="text-center">
-            <p className="text-sm text-warm-grey/50 font-medium mb-1">
-              Migraine tracker
-            </p>
             <h1 className="font-sans text-[28px] leading-tight text-foreground">
               {step === 'phone' ? 'Welcome.' : 'Verify your identity.'}
             </h1>

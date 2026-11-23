@@ -153,7 +153,7 @@ function InsightsPage() {
           Top triggers
         </p>
         <div className="rounded-3xl bg-card border border-border p-4">
-          <div className="flex justify-between text-sm text-warm-grey/50 mb-2">
+          <div className="flex justify-between text-[11px] text-warm-grey/30 mb-2">
             <span>0%</span>
             <span>25%</span>
             <span>50%</span>
