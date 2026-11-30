@@ -111,7 +111,8 @@ export async function loadAttacks(phone: string): Promise<SheetAttack[]> {
     }
 
     const sheetRaw = data.attacks ?? [];
-    const sheetDates = new Set(sheetRaw.map(a => a.date));
+    // Normalize to ISO so local dates ("2026-11-28") match sheet dates ("28/11/2026")
+    const sheetDates = new Set(sheetRaw.map(a => toISODate(a.date)));
 
     // Only merge locally-logged attacks that are very recent (< 2 h old) and
     // not yet saved to the sheet by the Make webhook.
@@ -119,7 +120,7 @@ export async function loadAttacks(phone: string): Promise<SheetAttack[]> {
     const pendingLocal = cached.filter(
       a =>
         !a.id.startsWith("sheet-") &&
-        !sheetDates.has(a.date) &&
+        !sheetDates.has(toISODate(a.date)) &&
         Date.now() - a.createdAt < TWO_HOURS,
     );
 
